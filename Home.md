@@ -1,5 +1,5 @@
 Welcome to the **GTIL Grid Tie Current Limiter** wiki!
 
-These GitHub Wiki pages are work-in-progress, as they are being migrated from our current [ditronix.net/wiki](https://ditronix.net//wiki) pages.
+Update 27/04/2023. This is an active R&D project. Details to follow.
 
-Dave Williams Jan 2023
+Dave Williams
