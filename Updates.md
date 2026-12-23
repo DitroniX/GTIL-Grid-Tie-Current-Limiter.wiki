@@ -1,5 +1,9 @@
 # Updates to the GTIL Grid-Tie Current Limiter project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to GTIL Grid-Tie Current Limiter, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
